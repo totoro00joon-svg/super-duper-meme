@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T06:17:34.965220+09:00",
+  "generated_at": "2026-12-01T19:08:01.207944+09:00",
   "summary": {
     "days": 114,
     "picks": 255,
-    "avg_return_pct": -11.48,
-    "win_rate_pct": 24.3
+    "avg_return_pct": -11.49,
+    "win_rate_pct": 23.9
   },
   "entries": [
     {
@@ -331,8 +331,8 @@
           "market": "KOSDAQ",
           "base_price": 14960.0,
           "score": 100.0,
-          "current_price": 14450.0,
-          "return_pct": -3.41
+          "current_price": 14150.0,
+          "return_pct": -5.41
         },
         {
           "code": "036540",
@@ -340,8 +340,8 @@
           "market": "KOSDAQ",
           "base_price": 6630.0,
           "score": 100.0,
-          "current_price": 9420.0,
-          "return_pct": 42.08
+          "current_price": 9440.0,
+          "return_pct": 42.38
         },
         {
           "code": "049070",
@@ -349,8 +349,8 @@
           "market": "KOSDAQ",
           "base_price": 18980.0,
           "score": 93.0,
-          "current_price": 18790.0,
-          "return_pct": -1.0
+          "current_price": 18630.0,
+          "return_pct": -1.84
         },
         {
           "code": "112610",
@@ -358,8 +358,8 @@
           "market": "KOSPI",
           "base_price": 50800.0,
           "score": 85.0,
-          "current_price": 40900.0,
-          "return_pct": -19.49
+          "current_price": 41950.0,
+          "return_pct": -17.42
         },
         {
           "code": "229640",
@@ -367,11 +367,11 @@
           "market": "KOSPI",
           "base_price": 49600.0,
           "score": 85.0,
-          "current_price": 38500.0,
-          "return_pct": -22.38
+          "current_price": 39750.0,
+          "return_pct": -19.86
         }
       ],
-      "avg_return_pct": -0.84
+      "avg_return_pct": -0.43
     },
     {
       "date": "2026-09-09",
@@ -382,8 +382,8 @@
           "market": "KOSPI",
           "base_price": 48450.0,
           "score": 93.0,
-          "current_price": 35050.0,
-          "return_pct": -27.66
+          "current_price": 35100.0,
+          "return_pct": -27.55
         },
         {
           "code": "304360",
@@ -391,8 +391,8 @@
           "market": "KOSDAQ",
           "base_price": 21900.0,
           "score": 93.0,
-          "current_price": 21000.0,
-          "return_pct": -4.11
+          "current_price": 21600.0,
+          "return_pct": -1.37
         },
         {
           "code": "279570",
@@ -400,8 +400,8 @@
           "market": "KOSPI",
           "base_price": 5810.0,
           "score": 93.0,
-          "current_price": 5320.0,
-          "return_pct": -8.43
+          "current_price": 5240.0,
+          "return_pct": -9.81
         },
         {
           "code": "095610",
@@ -418,11 +418,11 @@
           "market": "KOSDAQ",
           "base_price": 11370.0,
           "score": 85.0,
-          "current_price": 11330.0,
-          "return_pct": -0.35
+          "current_price": 11090.0,
+          "return_pct": -2.46
         }
       ],
-      "avg_return_pct": -15.7
+      "avg_return_pct": -15.83
     },
     {
       "date": "2026-09-08",
@@ -433,8 +433,8 @@
           "market": "KOSPI",
           "base_price": 78000.0,
           "score": 93.0,
-          "current_price": 46050.0,
-          "return_pct": -40.96
+          "current_price": 45850.0,
+          "return_pct": -41.22
         },
         {
           "code": "267250",
@@ -442,8 +442,8 @@
           "market": "KOSPI",
           "base_price": 243500.0,
           "score": 85.0,
-          "current_price": 126200.0,
-          "return_pct": -48.17
+          "current_price": 131400.0,
+          "return_pct": -46.04
         },
         {
           "code": "001040",
@@ -451,8 +451,8 @@
           "market": "KOSPI",
           "base_price": 132700.0,
           "score": 85.0,
-          "current_price": 132200.0,
-          "return_pct": -0.38
+          "current_price": 132500.0,
+          "return_pct": -0.15
         },
         {
           "code": "144510",
@@ -460,8 +460,8 @@
           "market": "KOSDAQ",
           "base_price": 15100.0,
           "score": 85.0,
-          "current_price": 10520.0,
-          "return_pct": -30.33
+          "current_price": 10530.0,
+          "return_pct": -30.26
         },
         {
           "code": "052690",
@@ -469,11 +469,11 @@
           "market": "KOSPI",
           "base_price": 122300.0,
           "score": 80.0,
-          "current_price": 69200.0,
-          "return_pct": -43.42
+          "current_price": 70700.0,
+          "return_pct": -42.19
         }
       ],
-      "avg_return_pct": -32.65
+      "avg_return_pct": -31.97
     },
     {
       "date": "2026-09-07",
@@ -484,8 +484,8 @@
           "market": "KOSPI",
           "base_price": 230000.0,
           "score": 93.0,
-          "current_price": 168400.0,
-          "return_pct": -26.78
+          "current_price": 174700.0,
+          "return_pct": -24.04
         },
         {
           "code": "484120",
@@ -493,8 +493,8 @@
           "market": "KOSDAQ",
           "base_price": 21500.0,
           "score": 90.0,
-          "current_price": 16600.0,
-          "return_pct": -22.79
+          "current_price": 15760.0,
+          "return_pct": -26.7
         },
         {
           "code": "108490",
@@ -502,8 +502,8 @@
           "market": "KOSDAQ",
           "base_price": 304500.0,
           "score": 82.0,
-          "current_price": 304000.0,
-          "return_pct": -0.16
+          "current_price": 301000.0,
+          "return_pct": -1.15
         },
         {
           "code": "003530",
@@ -511,8 +511,8 @@
           "market": "KOSPI",
           "base_price": 5100.0,
           "score": 80.0,
-          "current_price": 3875.0,
-          "return_pct": -24.02
+          "current_price": 3930.0,
+          "return_pct": -22.94
         },
         {
           "code": "234340",
@@ -520,11 +520,11 @@
           "market": "KOSDAQ",
           "base_price": 25250.0,
           "score": 80.0,
-          "current_price": 20150.0,
-          "return_pct": -20.2
+          "current_price": 20850.0,
+          "return_pct": -17.43
         }
       ],
-      "avg_return_pct": -18.79
+      "avg_return_pct": -18.45
     },
     {
       "date": "2026-09-04",
@@ -535,8 +535,8 @@
           "market": "KOSDAQ",
           "base_price": 5260.0,
           "score": 100.0,
-          "current_price": 3890.0,
-          "return_pct": -26.05
+          "current_price": 3930.0,
+          "return_pct": -25.29
         },
         {
           "code": "003690",
@@ -544,8 +544,8 @@
           "market": "KOSPI",
           "base_price": 15470.0,
           "score": 93.0,
-          "current_price": 11920.0,
-          "return_pct": -22.95
+          "current_price": 11820.0,
+          "return_pct": -23.59
         },
         {
           "code": "031210",
@@ -553,8 +553,8 @@
           "market": "KOSPI",
           "base_price": 44850.0,
           "score": 85.0,
-          "current_price": 38000.0,
-          "return_pct": -15.27
+          "current_price": 38150.0,
+          "return_pct": -14.94
         },
         {
           "code": "047050",
@@ -562,8 +562,8 @@
           "market": "KOSPI",
           "base_price": 55500.0,
           "score": 85.0,
-          "current_price": 48100.0,
-          "return_pct": -13.33
+          "current_price": 48350.0,
+          "return_pct": -12.88
         },
         {
           "code": "006120",
@@ -571,11 +571,11 @@
           "market": "KOSPI",
           "base_price": 53900.0,
           "score": 85.0,
-          "current_price": 67000.0,
-          "return_pct": 24.3
+          "current_price": 67600.0,
+          "return_pct": 25.42
         }
       ],
-      "avg_return_pct": -10.66
+      "avg_return_pct": -10.26
     },
     {
       "date": "2026-09-03",
@@ -586,8 +586,8 @@
           "market": "KOSPI",
           "base_price": 21900.0,
           "score": 85.0,
-          "current_price": 22750.0,
-          "return_pct": 3.88
+          "current_price": 23200.0,
+          "return_pct": 5.94
         },
         {
           "code": "044490",
@@ -595,8 +595,8 @@
           "market": "KOSDAQ",
           "base_price": 37250.0,
           "score": 80.0,
-          "current_price": 18130.0,
-          "return_pct": -51.33
+          "current_price": 18820.0,
+          "return_pct": -49.48
         },
         {
           "code": "024850",
@@ -604,8 +604,8 @@
           "market": "KOSDAQ",
           "base_price": 15690.0,
           "score": 80.0,
-          "current_price": 17800.0,
-          "return_pct": 13.45
+          "current_price": 19320.0,
+          "return_pct": 23.14
         },
         {
           "code": "253590",
@@ -613,8 +613,8 @@
           "market": "KOSDAQ",
           "base_price": 11550.0,
           "score": 80.0,
-          "current_price": 12260.0,
-          "return_pct": 6.15
+          "current_price": 12470.0,
+          "return_pct": 7.97
         },
         {
           "code": "096770",
@@ -622,11 +622,11 @@
           "market": "KOSPI",
           "base_price": 131500.0,
           "score": 75.0,
-          "current_price": 97500.0,
-          "return_pct": -25.86
+          "current_price": 98300.0,
+          "return_pct": -25.25
         }
       ],
-      "avg_return_pct": -10.74
+      "avg_return_pct": -7.54
     },
     {
       "date": "2026-09-02",
@@ -637,8 +637,8 @@
           "market": "KOSDAQ",
           "base_price": 9880.0,
           "score": 90.0,
-          "current_price": 13350.0,
-          "return_pct": 35.12
+          "current_price": 12580.0,
+          "return_pct": 27.33
         },
         {
           "code": "004170",
@@ -646,8 +646,8 @@
           "market": "KOSPI",
           "base_price": 436000.0,
           "score": 85.0,
-          "current_price": 268500.0,
-          "return_pct": -38.42
+          "current_price": 260000.0,
+          "return_pct": -40.37
         },
         {
           "code": "008770",
@@ -655,8 +655,8 @@
           "market": "KOSPI",
           "base_price": 44800.0,
           "score": 85.0,
-          "current_price": 39000.0,
-          "return_pct": -12.95
+          "current_price": 37550.0,
+          "return_pct": -16.18
         },
         {
           "code": "383220",
@@ -664,8 +664,8 @@
           "market": "KOSPI",
           "base_price": 68300.0,
           "score": 85.0,
-          "current_price": 60100.0,
-          "return_pct": -12.01
+          "current_price": 58700.0,
+          "return_pct": -14.06
         },
         {
           "code": "229640",
@@ -673,11 +673,11 @@
           "market": "KOSPI",
           "base_price": 47250.0,
           "score": 85.0,
-          "current_price": 38500.0,
-          "return_pct": -18.52
+          "current_price": 39750.0,
+          "return_pct": -15.87
         }
       ],
-      "avg_return_pct": -9.36
+      "avg_return_pct": -11.83
     },
     {
       "date": "2026-09-01",
@@ -688,8 +688,8 @@
           "market": "KOSPI",
           "base_price": 173300.0,
           "score": 100.0,
-          "current_price": 145900.0,
-          "return_pct": -15.81
+          "current_price": 151000.0,
+          "return_pct": -12.87
         },
         {
           "code": "415640",
@@ -697,8 +697,8 @@
           "market": "KOSPI",
           "base_price": 10580.0,
           "score": 93.0,
-          "current_price": 9950.0,
-          "return_pct": -5.95
+          "current_price": 9920.0,
+          "return_pct": -6.24
         },
         {
           "code": "298050",
@@ -706,8 +706,8 @@
           "market": "KOSPI",
           "base_price": 179800.0,
           "score": 90.0,
-          "current_price": 168500.0,
-          "return_pct": -6.28
+          "current_price": 167500.0,
+          "return_pct": -6.84
         },
         {
           "code": "100090",
@@ -715,8 +715,8 @@
           "market": "KOSPI",
           "base_price": 13800.0,
           "score": 90.0,
-          "current_price": 9950.0,
-          "return_pct": -27.9
+          "current_price": 9890.0,
+          "return_pct": -28.33
         },
         {
           "code": "011780",
@@ -724,11 +724,11 @@
           "market": "KOSPI",
           "base_price": 127500.0,
           "score": 85.0,
-          "current_price": 96000.0,
-          "return_pct": -24.71
+          "current_price": 95800.0,
+          "return_pct": -24.86
         }
       ],
-      "avg_return_pct": -16.13
+      "avg_return_pct": -15.83
     },
     {
       "date": "2026-08-31",
@@ -739,8 +739,8 @@
           "market": "KOSDAQ",
           "base_price": 17880.0,
           "score": 100.0,
-          "current_price": 12860.0,
-          "return_pct": -28.08
+          "current_price": 13020.0,
+          "return_pct": -27.18
         },
         {
           "code": "171090",
@@ -748,8 +748,8 @@
           "market": "KOSDAQ",
           "base_price": 71600.0,
           "score": 93.0,
-          "current_price": 81800.0,
-          "return_pct": 14.25
+          "current_price": 80700.0,
+          "return_pct": 12.71
         },
         {
           "code": "204620",
@@ -757,8 +757,8 @@
           "market": "KOSDAQ",
           "base_price": 5960.0,
           "score": 90.0,
-          "current_price": 6570.0,
-          "return_pct": 10.23
+          "current_price": 6360.0,
+          "return_pct": 6.71
         },
         {
           "code": "472850",
@@ -766,8 +766,8 @@
           "market": "KOSDAQ",
           "base_price": 5550.0,
           "score": 90.0,
-          "current_price": 3670.0,
-          "return_pct": -33.87
+          "current_price": 3640.0,
+          "return_pct": -34.41
         },
         {
           "code": "086450",
@@ -775,11 +775,11 @@
           "market": "KOSDAQ",
           "base_price": 21500.0,
           "score": 90.0,
-          "current_price": 26100.0,
-          "return_pct": 21.4
+          "current_price": 25850.0,
+          "return_pct": 20.23
         }
       ],
-      "avg_return_pct": -3.21
+      "avg_return_pct": -4.39
     },
     {
       "date": "2026-08-29",
@@ -790,8 +790,8 @@
           "market": "KOSDAQ",
           "base_price": 17880.0,
           "score": 100.0,
-          "current_price": 12860.0,
-          "return_pct": -28.08
+          "current_price": 13020.0,
+          "return_pct": -27.18
         },
         {
           "code": "171090",
@@ -799,8 +799,8 @@
           "market": "KOSDAQ",
           "base_price": 71600.0,
           "score": 93.0,
-          "current_price": 81800.0,
-          "return_pct": 14.25
+          "current_price": 80700.0,
+          "return_pct": 12.71
         },
         {
           "code": "204620",
@@ -808,8 +808,8 @@
           "market": "KOSDAQ",
           "base_price": 5960.0,
           "score": 90.0,
-          "current_price": 6570.0,
-          "return_pct": 10.23
+          "current_price": 6360.0,
+          "return_pct": 6.71
         },
         {
           "code": "472850",
@@ -817,8 +817,8 @@
           "market": "KOSDAQ",
           "base_price": 5550.0,
           "score": 90.0,
-          "current_price": 3670.0,
-          "return_pct": -33.87
+          "current_price": 3640.0,
+          "return_pct": -34.41
         },
         {
           "code": "086450",
@@ -826,11 +826,11 @@
           "market": "KOSDAQ",
           "base_price": 21500.0,
           "score": 90.0,
-          "current_price": 26100.0,
-          "return_pct": 21.4
+          "current_price": 25850.0,
+          "return_pct": 20.23
         }
       ],
-      "avg_return_pct": -3.21
+      "avg_return_pct": -4.39
     },
     {
       "date": "2026-08-28",
@@ -841,8 +841,8 @@
           "market": "KOSPI",
           "base_price": 219500.0,
           "score": 93.0,
-          "current_price": 131800.0,
-          "return_pct": -39.95
+          "current_price": 142600.0,
+          "return_pct": -35.03
         },
         {
           "code": "267260",
@@ -850,8 +850,8 @@
           "market": "KOSPI",
           "base_price": 821000.0,
           "score": 85.0,
-          "current_price": 453000.0,
-          "return_pct": -44.82
+          "current_price": 487500.0,
+          "return_pct": -40.62
         },
         {
           "code": "030200",
@@ -859,8 +859,8 @@
           "market": "KOSPI",
           "base_price": 53900.0,
           "score": 85.0,
-          "current_price": 44250.0,
-          "return_pct": -17.9
+          "current_price": 43850.0,
+          "return_pct": -18.65
         },
         {
           "code": "385540",
@@ -868,8 +868,8 @@
           "market": "KOSPI",
           "base_price": 103310.0,
           "score": 85.0,
-          "current_price": 106955.0,
-          "return_pct": 3.53
+          "current_price": 106920.0,
+          "return_pct": 3.49
         },
         {
           "code": "078340",
@@ -877,11 +877,11 @@
           "market": "KOSDAQ",
           "base_price": 35100.0,
           "score": 80.0,
-          "current_price": 28150.0,
-          "return_pct": -19.8
+          "current_price": 27500.0,
+          "return_pct": -21.65
         }
       ],
-      "avg_return_pct": -23.79
+      "avg_return_pct": -22.49
     },
     {
       "date": "2026-08-27",
@@ -892,8 +892,8 @@
           "market": "KOSPI",
           "base_price": 53900.0,
           "score": 85.0,
-          "current_price": 44250.0,
-          "return_pct": -17.9
+          "current_price": 43850.0,
+          "return_pct": -18.65
         },
         {
           "code": "035250",
@@ -901,8 +901,8 @@
           "market": "KOSPI",
           "base_price": 14580.0,
           "score": 85.0,
-          "current_price": 13810.0,
-          "return_pct": -5.28
+          "current_price": 13760.0,
+          "return_pct": -5.62
         },
         {
           "code": "025770",
@@ -910,8 +910,8 @@
           "market": "KOSDAQ",
           "base_price": 8080.0,
           "score": 85.0,
-          "current_price": 7830.0,
-          "return_pct": -3.09
+          "current_price": 7790.0,
+          "return_pct": -3.59
         },
         {
           "code": "014620",
@@ -919,8 +919,8 @@
           "market": "KOSDAQ",
           "base_price": 29500.0,
           "score": 75.0,
-          "current_price": 19090.0,
-          "return_pct": -35.29
+          "current_price": 19040.0,
+          "return_pct": -35.46
         },
         {
           "code": "051600",
@@ -928,11 +928,11 @@
           "market": "KOSPI",
           "base_price": 46550.0,
           "score": 75.0,
-          "current_price": 35050.0,
-          "return_pct": -24.7
+          "current_price": 35100.0,
+          "return_pct": -24.6
         }
       ],
-      "avg_return_pct": -17.25
+      "avg_return_pct": -17.58
     },
     {
       "date": "2026-08-26",
@@ -943,8 +943,8 @@
           "market": "KOSPI",
           "base_price": 108600.0,
           "score": 100.0,
-          "current_price": 69200.0,
-          "return_pct": -36.28
+          "current_price": 70700.0,
+          "return_pct": -34.9
         },
         {
           "code": "053030",
@@ -952,8 +952,8 @@
           "market": "KOSDAQ",
           "base_price": 7050.0,
           "score": 85.0,
-          "current_price": 8020.0,
-          "return_pct": 13.76
+          "current_price": 8130.0,
+          "return_pct": 15.32
         },
         {
           "code": "030000",
@@ -961,8 +961,8 @@
           "market": "KOSPI",
           "base_price": 19130.0,
           "score": 85.0,
-          "current_price": 19580.0,
-          "return_pct": 2.35
+          "current_price": 19830.0,
+          "return_pct": 3.66
         },
         {
           "code": "000720",
@@ -970,8 +970,8 @@
           "market": "KOSPI",
           "base_price": 121300.0,
           "score": 80.0,
-          "current_price": 75800.0,
-          "return_pct": -37.51
+          "current_price": 76800.0,
+          "return_pct": -36.69
         },
         {
           "code": "234340",
@@ -979,11 +979,11 @@
           "market": "KOSDAQ",
           "base_price": 22400.0,
           "score": 80.0,
-          "current_price": 20150.0,
-          "return_pct": -10.04
+          "current_price": 20850.0,
+          "return_pct": -6.92
         }
       ],
-      "avg_return_pct": -13.54
+      "avg_return_pct": -11.91
     },
     {
       "date": "2026-08-25",
@@ -994,8 +994,8 @@
           "market": "KOSPI",
           "base_price": 636000.0,
           "score": 85.0,
-          "current_price": 548000.0,
-          "return_pct": -13.84
+          "current_price": 567000.0,
+          "return_pct": -10.85
         },
         {
           "code": "060250",
@@ -1003,8 +1003,8 @@
           "market": "KOSDAQ",
           "base_price": 15370.0,
           "score": 80.0,
-          "current_price": 12480.0,
-          "return_pct": -18.8
+          "current_price": 12350.0,
+          "return_pct": -19.65
         },
         {
           "code": "445680",
@@ -1012,8 +1012,8 @@
           "market": "KOSDAQ",
           "base_price": 53700.0,
           "score": 73.0,
-          "current_price": 50000.0,
-          "return_pct": -6.89
+          "current_price": 46400.0,
+          "return_pct": -13.59
         },
         {
           "code": "011200",
@@ -1021,8 +1021,8 @@
           "market": "KOSPI",
           "base_price": 22850.0,
           "score": 73.0,
-          "current_price": 22750.0,
-          "return_pct": -0.44
+          "current_price": 22950.0,
+          "return_pct": 0.44
         },
         {
           "code": "247540",
@@ -1030,11 +1030,11 @@
           "market": "KOSDAQ",
           "base_price": 117000.0,
           "score": 73.0,
-          "current_price": 95300.0,
-          "return_pct": -18.55
+          "current_price": 94200.0,
+          "return_pct": -19.49
         }
       ],
-      "avg_return_pct": -11.7
+      "avg_return_pct": -12.63
     },
     {
       "date": "2026-08-24",
@@ -1045,8 +1045,8 @@
           "market": "KOSDAQ",
           "base_price": 5130.0,
           "score": 80.0,
-          "current_price": 3890.0,
-          "return_pct": -24.17
+          "current_price": 3925.0,
+          "return_pct": -23.49
         },
         {
           "code": "032830",
@@ -1054,8 +1054,8 @@
           "market": "KOSPI",
           "base_price": 328500.0,
           "score": 73.0,
-          "current_price": 259000.0,
-          "return_pct": -21.16
+          "current_price": 276000.0,
+          "return_pct": -15.98
         },
         {
           "code": "036190",
@@ -1063,8 +1063,8 @@
           "market": "KOSDAQ",
           "base_price": 33550.0,
           "score": 73.0,
-          "current_price": 33750.0,
-          "return_pct": 0.6
+          "current_price": 33600.0,
+          "return_pct": 0.15
         },
         {
           "code": "192400",
@@ -1072,8 +1072,8 @@
           "market": "KOSPI",
           "base_price": 27900.0,
           "score": 73.0,
-          "current_price": 25400.0,
-          "return_pct": -8.96
+          "current_price": 25300.0,
+          "return_pct": -9.32
         },
         {
           "code": "152100",
@@ -1081,11 +1081,11 @@
           "market": "KOSPI",
           "base_price": 111645.0,
           "score": 65.0,
-          "current_price": 82455.0,
-          "return_pct": -26.15
+          "current_price": 83885.0,
+          "return_pct": -24.86
         }
       ],
-      "avg_return_pct": -15.97
+      "avg_return_pct": -14.7
     },
     {
       "date": "2026-08-21",
@@ -1096,8 +1096,8 @@
           "market": "KOSPI",
           "base_price": 1691000.0,
           "score": 85.0,
-          "current_price": 1249000.0,
-          "return_pct": -26.14
+          "current_price": 1275000.0,
+          "return_pct": -24.6
         },
         {
           "code": "064260",
@@ -1105,8 +1105,8 @@
           "market": "KOSDAQ",
           "base_price": 5090.0,
           "score": 80.0,
-          "current_price": 3890.0,
-          "return_pct": -23.58
+          "current_price": 3925.0,
+          "return_pct": -22.89
         },
         {
           "code": "377300",
@@ -1114,8 +1114,8 @@
           "market": "KOSPI",
           "base_price": 44950.0,
           "score": 73.0,
-          "current_price": 34350.0,
-          "return_pct": -23.58
+          "current_price": 35000.0,
+          "return_pct": -22.14
         },
         {
           "code": "053030",
@@ -1123,8 +1123,8 @@
           "market": "KOSDAQ",
           "base_price": 7090.0,
           "score": 70.0,
-          "current_price": 8020.0,
-          "return_pct": 13.12
+          "current_price": 8130.0,
+          "return_pct": 14.67
         },
         {
           "code": "006040",
@@ -1132,11 +1132,11 @@
           "market": "KOSPI",
           "base_price": 37950.0,
           "score": 65.0,
-          "current_price": 31650.0,
-          "return_pct": -16.6
+          "current_price": 32000.0,
+          "return_pct": -15.68
         }
       ],
-      "avg_return_pct": -15.36
+      "avg_return_pct": -14.13
     },
     {
       "date": "2026-08-20",
@@ -1147,8 +1147,8 @@
           "market": "KOSPI",
           "base_price": 38450.0,
           "score": 65.0,
-          "current_price": 33300.0,
-          "return_pct": -13.39
+          "current_price": 33500.0,
+          "return_pct": -12.87
         },
         {
           "code": "003230",
@@ -1156,8 +1156,8 @@
           "market": "KOSPI",
           "base_price": 1304000.0,
           "score": 65.0,
-          "current_price": 1324000.0,
-          "return_pct": 1.53
+          "current_price": 1296000.0,
+          "return_pct": -0.61
         },
         {
           "code": "192400",
@@ -1165,8 +1165,8 @@
           "market": "KOSPI",
           "base_price": 27100.0,
           "score": 65.0,
-          "current_price": 25400.0,
-          "return_pct": -6.27
+          "current_price": 25300.0,
+          "return_pct": -6.64
         },
         {
           "code": "101730",
@@ -1174,8 +1174,8 @@
           "market": "KOSDAQ",
           "base_price": 4815.0,
           "score": 60.0,
-          "current_price": 4115.0,
-          "return_pct": -14.54
+          "current_price": 4000.0,
+          "return_pct": -16.93
         },
         {
           "code": "257720",
@@ -1183,11 +1183,11 @@
           "market": "KOSDAQ",
           "base_price": 45300.0,
           "score": 60.0,
-          "current_price": 31550.0,
-          "return_pct": -30.35
+          "current_price": 30000.0,
+          "return_pct": -33.77
         }
       ],
-      "avg_return_pct": -12.6
+      "avg_return_pct": -14.16
     },
     {
       "date": "2026-08-19",
@@ -1198,8 +1198,8 @@
           "market": "KOSPI",
           "base_price": 310500.0,
           "score": 85.0,
-          "current_price": 259000.0,
-          "return_pct": -16.59
+          "current_price": 276000.0,
+          "return_pct": -11.11
         },
         {
           "code": "102940",
@@ -1207,8 +1207,8 @@
           "market": "KOSDAQ",
           "base_price": 18600.0,
           "score": 85.0,
-          "current_price": 13730.0,
-          "return_pct": -26.18
+          "current_price": 13790.0,
+          "return_pct": -25.86
         },
         {
           "code": "441800",
@@ -1216,8 +1216,8 @@
           "market": "KOSPI",
           "base_price": 28855.0,
           "score": 85.0,
-          "current_price": 22580.0,
-          "return_pct": -21.75
+          "current_price": 23070.0,
+          "return_pct": -20.05
         },
         {
           "code": "030200",
@@ -1225,8 +1225,8 @@
           "market": "KOSPI",
           "base_price": 54300.0,
           "score": 85.0,
-          "current_price": 44250.0,
-          "return_pct": -18.51
+          "current_price": 43850.0,
+          "return_pct": -19.24
         },
         {
           "code": "442580",
@@ -1234,11 +1234,11 @@
           "market": "KOSPI",
           "base_price": 104205.0,
           "score": 85.0,
-          "current_price": 68580.0,
-          "return_pct": -34.19
+          "current_price": 69670.0,
+          "return_pct": -33.14
         }
       ],
-      "avg_return_pct": -23.44
+      "avg_return_pct": -21.88
     },
     {
       "date": "2026-08-18",
@@ -1249,8 +1249,8 @@
           "market": "KOSDAQ",
           "base_price": 65500.0,
           "score": 93.0,
-          "current_price": 34400.0,
-          "return_pct": -47.48
+          "current_price": 35050.0,
+          "return_pct": -46.49
         },
         {
           "code": "017670",
@@ -1258,8 +1258,8 @@
           "market": "KOSPI",
           "base_price": 100500.0,
           "score": 93.0,
-          "current_price": 67600.0,
-          "return_pct": -32.74
+          "current_price": 67100.0,
+          "return_pct": -33.23
         },
         {
           "code": "152100",
@@ -1267,8 +1267,8 @@
           "market": "KOSPI",
           "base_price": 111750.0,
           "score": 85.0,
-          "current_price": 82455.0,
-          "return_pct": -26.21
+          "current_price": 83885.0,
+          "return_pct": -24.94
         },
         {
           "code": "065680",
@@ -1276,8 +1276,8 @@
           "market": "KOSDAQ",
           "base_price": 25350.0,
           "score": 85.0,
-          "current_price": 15380.0,
-          "return_pct": -39.33
+          "current_price": 16100.0,
+          "return_pct": -36.49
         },
         {
           "code": "148020",
@@ -1285,11 +1285,11 @@
           "market": "KOSPI",
           "base_price": 110885.0,
           "score": 85.0,
-          "current_price": 82020.0,
-          "return_pct": -26.03
+          "current_price": 83375.0,
+          "return_pct": -24.81
         }
       ],
-      "avg_return_pct": -34.36
+      "avg_return_pct": -33.19
     },
     {
       "date": "2026-08-17",
@@ -1300,8 +1300,8 @@
           "market": "KOSDAQ",
           "base_price": 65500.0,
           "score": 93.0,
-          "current_price": 34400.0,
-          "return_pct": -47.48
+          "current_price": 35050.0,
+          "return_pct": -46.49
         },
         {
           "code": "017670",
@@ -1309,8 +1309,8 @@
           "market": "KOSPI",
           "base_price": 100500.0,
           "score": 93.0,
-          "current_price": 67600.0,
-          "return_pct": -32.74
+          "current_price": 67100.0,
+          "return_pct": -33.23
         },
         {
           "code": "152100",
@@ -1318,8 +1318,8 @@
           "market": "KOSPI",
           "base_price": 111750.0,
           "score": 85.0,
-          "current_price": 82455.0,
-          "return_pct": -26.21
+          "current_price": 83885.0,
+          "return_pct": -24.94
         },
         {
           "code": "065680",
@@ -1327,8 +1327,8 @@
           "market": "KOSDAQ",
           "base_price": 25350.0,
           "score": 85.0,
-          "current_price": 15380.0,
-          "return_pct": -39.33
+          "current_price": 16100.0,
+          "return_pct": -36.49
         },
         {
           "code": "148020",
@@ -1336,11 +1336,11 @@
           "market": "KOSPI",
           "base_price": 110885.0,
           "score": 85.0,
-          "current_price": 82020.0,
-          "return_pct": -26.03
+          "current_price": 83375.0,
+          "return_pct": -24.81
         }
       ],
-      "avg_return_pct": -34.36
+      "avg_return_pct": -33.19
     },
     {
       "date": "2026-08-14",
@@ -1351,8 +1351,8 @@
           "market": "KOSPI",
           "base_price": 38050.0,
           "score": 93.0,
-          "current_price": 25300.0,
-          "return_pct": -33.51
+          "current_price": 25700.0,
+          "return_pct": -32.46
         },
         {
           "code": "356860",
@@ -1360,8 +1360,8 @@
           "market": "KOSDAQ",
           "base_price": 31200.0,
           "score": 93.0,
-          "current_price": 42250.0,
-          "return_pct": 35.42
+          "current_price": 43950.0,
+          "return_pct": 40.87
         },
         {
           "code": "187660",
@@ -1369,8 +1369,8 @@
           "market": "KOSDAQ",
           "base_price": 4920.0,
           "score": 90.0,
-          "current_price": 7050.0,
-          "return_pct": 43.29
+          "current_price": 6830.0,
+          "return_pct": 38.82
         },
         {
           "code": "161390",
@@ -1378,8 +1378,8 @@
           "market": "KOSPI",
           "base_price": 71500.0,
           "score": 85.0,
-          "current_price": 59500.0,
-          "return_pct": -16.78
+          "current_price": 57700.0,
+          "return_pct": -19.3
         },
         {
           "code": "323410",
@@ -1387,11 +1387,11 @@
           "market": "KOSPI",
           "base_price": 22150.0,
           "score": 85.0,
-          "current_price": 22750.0,
-          "return_pct": 2.71
+          "current_price": 23200.0,
+          "return_pct": 4.74
         }
       ],
-      "avg_return_pct": 6.23
+      "avg_return_pct": 6.53
     },
     {
       "date": "2026-08-13",
@@ -1402,8 +1402,8 @@
           "market": "KOSDAQ",
           "base_price": 36900.0,
           "score": 85.0,
-          "current_price": 24650.0,
-          "return_pct": -33.2
+          "current_price": 24050.0,
+          "return_pct": -34.82
         },
         {
           "code": "064760",
@@ -1411,8 +1411,8 @@
           "market": "KOSDAQ",
           "base_price": 229000.0,
           "score": 83.0,
-          "current_price": 184900.0,
-          "return_pct": -19.26
+          "current_price": 180800.0,
+          "return_pct": -21.05
         },
         {
           "code": "036930",
@@ -1420,8 +1420,8 @@
           "market": "KOSDAQ",
           "base_price": 174000.0,
           "score": 83.0,
-          "current_price": 166900.0,
-          "return_pct": -4.08
+          "current_price": 166600.0,
+          "return_pct": -4.25
         },
         {
           "code": "122640",
@@ -1429,8 +1429,8 @@
           "market": "KOSDAQ",
           "base_price": 27400.0,
           "score": 83.0,
-          "current_price": 26150.0,
-          "return_pct": -4.56
+          "current_price": 25000.0,
+          "return_pct": -8.76
         },
         {
           "code": "101730",
@@ -1438,11 +1438,11 @@
           "market": "KOSDAQ",
           "base_price": 4560.0,
           "score": 82.0,
-          "current_price": 4115.0,
-          "return_pct": -9.76
+          "current_price": 4000.0,
+          "return_pct": -12.28
         }
       ],
-      "avg_return_pct": -14.17
+      "avg_return_pct": -16.23
     },
     {
       "date": "2026-08-12",
@@ -1453,8 +1453,8 @@
           "market": "KOSPI",
           "base_price": 84500.0,
           "score": 90.0,
-          "current_price": 82500.0,
-          "return_pct": -2.37
+          "current_price": 83700.0,
+          "return_pct": -0.95
         },
         {
           "code": "091700",
@@ -1462,8 +1462,8 @@
           "market": "KOSDAQ",
           "base_price": 5890.0,
           "score": 85.0,
-          "current_price": 3800.0,
-          "return_pct": -35.48
+          "current_price": 3720.0,
+          "return_pct": -36.84
         },
         {
           "code": "247540",
@@ -1471,8 +1471,8 @@
           "market": "KOSDAQ",
           "base_price": 109800.0,
           "score": 85.0,
-          "current_price": 95300.0,
-          "return_pct": -13.21
+          "current_price": 94200.0,
+          "return_pct": -14.21
         },
         {
           "code": "039440",
@@ -1480,8 +1480,8 @@
           "market": "KOSDAQ",
           "base_price": 24000.0,
           "score": 85.0,
-          "current_price": 22100.0,
-          "return_pct": -7.92
+          "current_price": 22250.0,
+          "return_pct": -7.29
         },
         {
           "code": "178320",
@@ -1489,11 +1489,11 @@
           "market": "KOSDAQ",
           "base_price": 38300.0,
           "score": 85.0,
-          "current_price": 35300.0,
-          "return_pct": -7.83
+          "current_price": 35200.0,
+          "return_pct": -8.09
         }
       ],
-      "avg_return_pct": -13.36
+      "avg_return_pct": -13.48
     },
     {
       "date": "2026-08-11",
@@ -1504,8 +1504,8 @@
           "market": "KOSPI",
           "base_price": 72000.0,
           "score": 100.0,
-          "current_price": 65500.0,
-          "return_pct": -9.03
+          "current_price": 65200.0,
+          "return_pct": -9.44
         },
         {
           "code": "001450",
@@ -1513,8 +1513,8 @@
           "market": "KOSPI",
           "base_price": 41000.0,
           "score": 93.0,
-          "current_price": 35350.0,
-          "return_pct": -13.78
+          "current_price": 35700.0,
+          "return_pct": -12.93
         },
         {
           "code": "027360",
@@ -1522,8 +1522,8 @@
           "market": "KOSDAQ",
           "base_price": 3625.0,
           "score": 90.0,
-          "current_price": 3030.0,
-          "return_pct": -16.41
+          "current_price": 3130.0,
+          "return_pct": -13.66
         },
         {
           "code": "314130",
@@ -1531,8 +1531,8 @@
           "market": "KOSDAQ",
           "base_price": 4160.0,
           "score": 90.0,
-          "current_price": 2525.0,
-          "return_pct": -39.3
+          "current_price": 2425.0,
+          "return_pct": -41.71
         },
         {
           "code": "099430",
@@ -1540,11 +1540,11 @@
           "market": "KOSDAQ",
           "base_price": 3720.0,
           "score": 85.0,
-          "current_price": 3390.0,
-          "return_pct": -8.87
+          "current_price": 3510.0,
+          "return_pct": -5.65
         }
       ],
-      "avg_return_pct": -17.48
+      "avg_return_pct": -16.68
     },
     {
       "date": "2026-08-10",
@@ -1555,8 +1555,8 @@
           "market": "KOSPI",
           "base_price": 129600.0,
           "score": 100.0,
-          "current_price": 96000.0,
-          "return_pct": -25.93
+          "current_price": 95700.0,
+          "return_pct": -26.16
         },
         {
           "code": "095500",
@@ -1564,8 +1564,8 @@
           "market": "KOSDAQ",
           "base_price": 7270.0,
           "score": 100.0,
-          "current_price": 5330.0,
-          "return_pct": -26.69
+          "current_price": 5340.0,
+          "return_pct": -26.55
         },
         {
           "code": "007070",
@@ -1573,8 +1573,8 @@
           "market": "KOSPI",
           "base_price": 28350.0,
           "score": 100.0,
-          "current_price": 21050.0,
-          "return_pct": -25.75
+          "current_price": 20900.0,
+          "return_pct": -26.28
         },
         {
           "code": "020150",
@@ -1582,8 +1582,8 @@
           "market": "KOSPI",
           "base_price": 30600.0,
           "score": 93.0,
-          "current_price": 44550.0,
-          "return_pct": 45.59
+          "current_price": 43450.0,
+          "return_pct": 41.99
         },
         {
           "code": "278280",
@@ -1591,11 +1591,11 @@
           "market": "KOSDAQ",
           "base_price": 35400.0,
           "score": 93.0,
-          "current_price": 30600.0,
-          "return_pct": -13.56
+          "current_price": 29600.0,
+          "return_pct": -16.38
         }
       ],
-      "avg_return_pct": -9.27
+      "avg_return_pct": -10.68
     },
     {
       "date": "2026-08-07",
@@ -1606,8 +1606,8 @@
           "market": "KOSDAQ",
           "base_price": 5780.0,
           "score": 100.0,
-          "current_price": 7530.0,
-          "return_pct": 30.28
+          "current_price": 8370.0,
+          "return_pct": 44.81
         },
         {
           "code": "095500",
@@ -1615,8 +1615,8 @@
           "market": "KOSDAQ",
           "base_price": 7190.0,
           "score": 93.0,
-          "current_price": 5330.0,
-          "return_pct": -25.87
+          "current_price": 5340.0,
+          "return_pct": -25.73
         },
         {
           "code": "114190",
@@ -1624,8 +1624,8 @@
           "market": "KOSDAQ",
           "base_price": 8850.0,
           "score": 90.0,
-          "current_price": 7040.0,
-          "return_pct": -20.45
+          "current_price": 7360.0,
+          "return_pct": -16.84
         },
         {
           "code": "278280",
@@ -1633,8 +1633,8 @@
           "market": "KOSDAQ",
           "base_price": 35600.0,
           "score": 85.0,
-          "current_price": 30600.0,
-          "return_pct": -14.04
+          "current_price": 29600.0,
+          "return_pct": -16.85
         },
         {
           "code": "217730",
@@ -1642,11 +1642,11 @@
           "market": "KOSDAQ",
           "base_price": 2485.0,
           "score": 85.0,
-          "current_price": 2120.0,
-          "return_pct": -14.69
+          "current_price": 2075.0,
+          "return_pct": -16.5
         }
       ],
-      "avg_return_pct": -8.95
+      "avg_return_pct": -6.22
     },
     {
       "date": "2026-08-06",
@@ -1657,8 +1657,8 @@
           "market": "KOSPI",
           "base_price": 82000.0,
           "score": 93.0,
-          "current_price": 97200.0,
-          "return_pct": 18.54
+          "current_price": 92900.0,
+          "return_pct": 13.29
         },
         {
           "code": "034810",
@@ -1666,8 +1666,8 @@
           "market": "KOSDAQ",
           "base_price": 6490.0,
           "score": 85.0,
-          "current_price": 5640.0,
-          "return_pct": -13.1
+          "current_price": 5700.0,
+          "return_pct": -12.17
         },
         {
           "code": "211050",
@@ -1675,8 +1675,8 @@
           "market": "KOSDAQ",
           "base_price": 10360.0,
           "score": 85.0,
-          "current_price": 10800.0,
-          "return_pct": 4.25
+          "current_price": 10570.0,
+          "return_pct": 2.03
         },
         {
           "code": "068760",
@@ -1684,8 +1684,8 @@
           "market": "KOSDAQ",
           "base_price": 42000.0,
           "score": 85.0,
-          "current_price": 43650.0,
-          "return_pct": 3.93
+          "current_price": 42700.0,
+          "return_pct": 1.67
         },
         {
           "code": "000240",
@@ -1697,7 +1697,7 @@
           "return_pct": -24.17
         }
       ],
-      "avg_return_pct": -2.11
+      "avg_return_pct": -3.87
     },
     {
       "date": "2026-08-05",
@@ -1708,8 +1708,8 @@
           "market": "KOSPI",
           "base_price": 5640.0,
           "score": 100.0,
-          "current_price": 5070.0,
-          "return_pct": -10.11
+          "current_price": 5180.0,
+          "return_pct": -8.16
         },
         {
           "code": "030520",
@@ -1717,8 +1717,8 @@
           "market": "KOSDAQ",
           "base_price": 18570.0,
           "score": 93.0,
-          "current_price": 14040.0,
-          "return_pct": -24.39
+          "current_price": 17000.0,
+          "return_pct": -8.45
         },
         {
           "code": "035760",
@@ -1726,8 +1726,8 @@
           "market": "KOSDAQ",
           "base_price": 33900.0,
           "score": 93.0,
-          "current_price": 52100.0,
-          "return_pct": 53.69
+          "current_price": 50500.0,
+          "return_pct": 48.97
         },
         {
           "code": "009450",
@@ -1735,8 +1735,8 @@
           "market": "KOSPI",
           "base_price": 68500.0,
           "score": 93.0,
-          "current_price": 65500.0,
-          "return_pct": -4.38
+          "current_price": 63600.0,
+          "return_pct": -7.15
         },
         {
           "code": "194700",
@@ -1744,11 +1744,11 @@
           "market": "KOSDAQ",
           "base_price": 14920.0,
           "score": 90.0,
-          "current_price": 8930.0,
-          "return_pct": -40.15
+          "current_price": 8810.0,
+          "return_pct": -40.95
         }
       ],
-      "avg_return_pct": -5.07
+      "avg_return_pct": -3.15
     },
     {
       "date": "2026-08-04",
@@ -1759,8 +1759,8 @@
           "market": "KOSDAQ",
           "base_price": 19180.0,
           "score": 93.0,
-          "current_price": 11920.0,
-          "return_pct": -37.85
+          "current_price": 11610.0,
+          "return_pct": -39.47
         },
         {
           "code": "117730",
@@ -1768,8 +1768,8 @@
           "market": "KOSDAQ",
           "base_price": 12830.0,
           "score": 83.0,
-          "current_price": 14430.0,
-          "return_pct": 12.47
+          "current_price": 14810.0,
+          "return_pct": 15.43
         },
         {
           "code": "385540",
@@ -1777,8 +1777,8 @@
           "market": "KOSPI",
           "base_price": 102895.0,
           "score": 80.0,
-          "current_price": 106955.0,
-          "return_pct": 3.95
+          "current_price": 106920.0,
+          "return_pct": 3.91
         },
         {
           "code": "448900",
@@ -1786,8 +1786,8 @@
           "market": "KOSDAQ",
           "base_price": 60200.0,
           "score": 80.0,
-          "current_price": 63400.0,
-          "return_pct": 5.32
+          "current_price": 62100.0,
+          "return_pct": 3.16
         },
         {
           "code": "271560",
@@ -1795,11 +1795,11 @@
           "market": "KOSPI",
           "base_price": 133500.0,
           "score": 75.0,
-          "current_price": 113000.0,
-          "return_pct": -15.36
+          "current_price": 112500.0,
+          "return_pct": -15.73
         }
       ],
-      "avg_return_pct": -6.29
+      "avg_return_pct": -6.54
     },
     {
       "date": "2026-08-03",
@@ -1810,8 +1810,8 @@
           "market": "KOSPI",
           "base_price": 5470.0,
           "score": 100.0,
-          "current_price": 5070.0,
-          "return_pct": -7.31
+          "current_price": 5180.0,
+          "return_pct": -5.3
         },
         {
           "code": "236200",
@@ -1819,8 +1819,8 @@
           "market": "KOSDAQ",
           "base_price": 51100.0,
           "score": 93.0,
-          "current_price": 56600.0,
-          "return_pct": 10.76
+          "current_price": 57000.0,
+          "return_pct": 11.55
         },
         {
           "code": "475400",
@@ -1828,8 +1828,8 @@
           "market": "KOSDAQ",
           "base_price": 18690.0,
           "score": 90.0,
-          "current_price": 24150.0,
-          "return_pct": 29.21
+          "current_price": 24600.0,
+          "return_pct": 31.62
         },
         {
           "code": "039830",
@@ -1837,8 +1837,8 @@
           "market": "KOSDAQ",
           "base_price": 21950.0,
           "score": 90.0,
-          "current_price": 15840.0,
-          "return_pct": -27.84
+          "current_price": 15650.0,
+          "return_pct": -28.7
         },
         {
           "code": "383220",
@@ -1846,11 +1846,11 @@
           "market": "KOSPI",
           "base_price": 80500.0,
           "score": 85.0,
-          "current_price": 60100.0,
-          "return_pct": -25.34
+          "current_price": 58700.0,
+          "return_pct": -27.08
         }
       ],
-      "avg_return_pct": -4.1
+      "avg_return_pct": -3.58
     },
     {
       "date": "2026-07-31",
@@ -1861,8 +1861,8 @@
           "market": "KOSDAQ",
           "base_price": 23050.0,
           "score": 100.0,
-          "current_price": 26900.0,
-          "return_pct": 16.7
+          "current_price": 27250.0,
+          "return_pct": 18.22
         },
         {
           "code": "090430",
@@ -1870,8 +1870,8 @@
           "market": "KOSPI",
           "base_price": 134000.0,
           "score": 100.0,
-          "current_price": 138100.0,
-          "return_pct": 3.06
+          "current_price": 139000.0,
+          "return_pct": 3.73
         },
         {
           "code": "439260",
@@ -1879,8 +1879,8 @@
           "market": "KOSPI",
           "base_price": 49050.0,
           "score": 93.0,
-          "current_price": 38900.0,
-          "return_pct": -20.69
+          "current_price": 40100.0,
+          "return_pct": -18.25
         },
         {
           "code": "280360",
@@ -1888,8 +1888,8 @@
           "market": "KOSPI",
           "base_price": 106000.0,
           "score": 93.0,
-          "current_price": 127500.0,
-          "return_pct": 20.28
+          "current_price": 125800.0,
+          "return_pct": 18.68
         },
         {
           "code": "455900",
@@ -1897,11 +1897,11 @@
           "market": "KOSDAQ",
           "base_price": 19050.0,
           "score": 80.0,
-          "current_price": 22000.0,
-          "return_pct": 15.49
+          "current_price": 21450.0,
+          "return_pct": 12.6
         }
       ],
-      "avg_return_pct": 6.97
+      "avg_return_pct": 7.0
     },
     {
       "date": "2026-07-30",
@@ -1912,8 +1912,8 @@
           "market": "KOSDAQ",
           "base_price": 14200.0,
           "score": 100.0,
-          "current_price": 12870.0,
-          "return_pct": -9.37
+          "current_price": 12790.0,
+          "return_pct": -9.93
         },
         {
           "code": "068270",
@@ -1921,8 +1921,8 @@
           "market": "KOSPI",
           "base_price": 180000.0,
           "score": 100.0,
-          "current_price": 222000.0,
-          "return_pct": 23.33
+          "current_price": 221500.0,
+          "return_pct": 23.06
         },
         {
           "code": "005300",
@@ -1930,8 +1930,8 @@
           "market": "KOSPI",
           "base_price": 100700.0,
           "score": 93.0,
-          "current_price": 104600.0,
-          "return_pct": 3.87
+          "current_price": 105000.0,
+          "return_pct": 4.27
         },
         {
           "code": "484810",
@@ -1939,8 +1939,8 @@
           "market": "KOSDAQ",
           "base_price": 13870.0,
           "score": 80.0,
-          "current_price": 9500.0,
-          "return_pct": -31.51
+          "current_price": 9450.0,
+          "return_pct": -31.87
         },
         {
           "code": "448900",
@@ -1948,11 +1948,11 @@
           "market": "KOSDAQ",
           "base_price": 55800.0,
           "score": 80.0,
-          "current_price": 63400.0,
-          "return_pct": 13.62
+          "current_price": 62100.0,
+          "return_pct": 11.29
         }
       ],
-      "avg_return_pct": -0.01
+      "avg_return_pct": -0.64
     },
     {
       "date": "2026-07-29",
@@ -1963,8 +1963,8 @@
           "market": "KOSDAQ",
           "base_price": 11230.0,
           "score": 100.0,
-          "current_price": 10000.0,
-          "return_pct": -10.95
+          "current_price": 10040.0,
+          "return_pct": -10.6
         },
         {
           "code": "042000",
@@ -1972,8 +1972,8 @@
           "market": "KOSDAQ",
           "base_price": 17230.0,
           "score": 85.0,
-          "current_price": 14650.0,
-          "return_pct": -14.97
+          "current_price": 13990.0,
+          "return_pct": -18.8
         },
         {
           "code": "448900",
@@ -1981,8 +1981,8 @@
           "market": "KOSDAQ",
           "base_price": 51300.0,
           "score": 83.0,
-          "current_price": 63400.0,
-          "return_pct": 23.59
+          "current_price": 62100.0,
+          "return_pct": 21.05
         },
         {
           "code": "207940",
@@ -1990,8 +1990,8 @@
           "market": "KOSPI",
           "base_price": 1549000.0,
           "score": 80.0,
-          "current_price": 1347000.0,
-          "return_pct": -13.04
+          "current_price": 1305000.0,
+          "return_pct": -15.75
         },
         {
           "code": "092460",
@@ -1999,11 +1999,11 @@
           "market": "KOSDAQ",
           "base_price": 16750.0,
           "score": 80.0,
-          "current_price": 12380.0,
-          "return_pct": -26.09
+          "current_price": 12300.0,
+          "return_pct": -26.57
         }
       ],
-      "avg_return_pct": -8.29
+      "avg_return_pct": -10.13
     },
     {
       "date": "2026-07-28",
@@ -2014,8 +2014,8 @@
           "market": "KOSDAQ",
           "base_price": 4590.0,
           "score": 90.0,
-          "current_price": 3890.0,
-          "return_pct": -15.25
+          "current_price": 3925.0,
+          "return_pct": -14.49
         },
         {
           "code": "099190",
@@ -2023,8 +2023,8 @@
           "market": "KOSDAQ",
           "base_price": 17500.0,
           "score": 90.0,
-          "current_price": 13140.0,
-          "return_pct": -24.91
+          "current_price": 13050.0,
+          "return_pct": -25.43
         },
         {
           "code": "029780",
@@ -2032,8 +2032,8 @@
           "market": "KOSPI",
           "base_price": 50200.0,
           "score": 85.0,
-          "current_price": 43500.0,
-          "return_pct": -13.35
+          "current_price": 43800.0,
+          "return_pct": -12.75
         },
         {
           "code": "257720",
@@ -2041,8 +2041,8 @@
           "market": "KOSDAQ",
           "base_price": 38400.0,
           "score": 85.0,
-          "current_price": 31550.0,
-          "return_pct": -17.84
+          "current_price": 30000.0,
+          "return_pct": -21.88
         },
         {
           "code": "051600",
@@ -2050,11 +2050,11 @@
           "market": "KOSPI",
           "base_price": 46550.0,
           "score": 85.0,
-          "current_price": 35050.0,
-          "return_pct": -24.7
+          "current_price": 35100.0,
+          "return_pct": -24.6
         }
       ],
-      "avg_return_pct": -19.21
+      "avg_return_pct": -19.83
     },
     {
       "date": "2026-07-27",
@@ -2065,8 +2065,8 @@
           "market": "KOSPI",
           "base_price": 1518000.0,
           "score": 100.0,
-          "current_price": 1347000.0,
-          "return_pct": -11.26
+          "current_price": 1305000.0,
+          "return_pct": -14.03
         },
         {
           "code": "013030",
@@ -2074,8 +2074,8 @@
           "market": "KOSDAQ",
           "base_price": 32650.0,
           "score": 93.0,
-          "current_price": 30650.0,
-          "return_pct": -6.13
+          "current_price": 30850.0,
+          "return_pct": -5.51
         },
         {
           "code": "036460",
@@ -2083,8 +2083,8 @@
           "market": "KOSPI",
           "base_price": 34950.0,
           "score": 93.0,
-          "current_price": 35850.0,
-          "return_pct": 2.58
+          "current_price": 36450.0,
+          "return_pct": 4.29
         },
         {
           "code": "389260",
@@ -2092,8 +2092,8 @@
           "market": "KOSDAQ",
           "base_price": 15850.0,
           "score": 90.0,
-          "current_price": 12260.0,
-          "return_pct": -22.65
+          "current_price": 12290.0,
+          "return_pct": -22.46
         },
         {
           "code": "340570",
@@ -2101,11 +2101,11 @@
           "market": "KOSDAQ",
           "base_price": 56300.0,
           "score": 85.0,
-          "current_price": 29700.0,
-          "return_pct": -47.25
+          "current_price": 28700.0,
+          "return_pct": -49.02
         }
       ],
-      "avg_return_pct": -16.94
+      "avg_return_pct": -17.35
     },
     {
       "date": "2026-07-24",
@@ -2116,8 +2116,8 @@
           "market": "KOSDAQ",
           "base_price": 5010.0,
           "score": 93.0,
-          "current_price": 3895.0,
-          "return_pct": -22.26
+          "current_price": 3925.0,
+          "return_pct": -21.66
         },
         {
           "code": "006360",
@@ -2125,8 +2125,8 @@
           "market": "KOSPI",
           "base_price": 34400.0,
           "score": 90.0,
-          "current_price": 28900.0,
-          "return_pct": -15.99
+          "current_price": 29150.0,
+          "return_pct": -15.26
         },
         {
           "code": "012630",
@@ -2134,8 +2134,8 @@
           "market": "KOSPI",
           "base_price": 23100.0,
           "score": 90.0,
-          "current_price": 20950.0,
-          "return_pct": -9.31
+          "current_price": 20350.0,
+          "return_pct": -11.9
         },
         {
           "code": "079160",
@@ -2143,8 +2143,8 @@
           "market": "KOSPI",
           "base_price": 4710.0,
           "score": 85.0,
-          "current_price": 5360.0,
-          "return_pct": 13.8
+          "current_price": 5240.0,
+          "return_pct": 11.25
         },
         {
           "code": "047810",
@@ -2152,11 +2152,11 @@
           "market": "KOSPI",
           "base_price": 164100.0,
           "score": 85.0,
-          "current_price": 106000.0,
-          "return_pct": -35.41
+          "current_price": 109000.0,
+          "return_pct": -33.58
         }
       ],
-      "avg_return_pct": -13.83
+      "avg_return_pct": -14.23
     },
     {
       "date": "2026-07-23",
@@ -2167,8 +2167,8 @@
           "market": "KOSDAQ",
           "base_price": 9260.0,
           "score": 100.0,
-          "current_price": 5770.0,
-          "return_pct": -37.69
+          "current_price": 5900.0,
+          "return_pct": -36.29
         },
         {
           "code": "049070",
@@ -2176,8 +2176,8 @@
           "market": "KOSDAQ",
           "base_price": 18860.0,
           "score": 100.0,
-          "current_price": 18790.0,
-          "return_pct": -0.37
+          "current_price": 18590.0,
+          "return_pct": -1.43
         },
         {
           "code": "017670",
@@ -2185,8 +2185,8 @@
           "market": "KOSPI",
           "base_price": 94100.0,
           "score": 93.0,
-          "current_price": 67600.0,
-          "return_pct": -28.16
+          "current_price": 67100.0,
+          "return_pct": -28.69
         },
         {
           "code": "267250",
@@ -2194,8 +2194,8 @@
           "market": "KOSPI",
           "base_price": 212000.0,
           "score": 85.0,
-          "current_price": 126200.0,
-          "return_pct": -40.47
+          "current_price": 131300.0,
+          "return_pct": -38.07
         },
         {
           "code": "000270",
@@ -2203,11 +2203,11 @@
           "market": "KOSPI",
           "base_price": 146800.0,
           "score": 85.0,
-          "current_price": 97900.0,
-          "return_pct": -33.31
+          "current_price": 98800.0,
+          "return_pct": -32.7
         }
       ],
-      "avg_return_pct": -28.0
+      "avg_return_pct": -27.44
     },
     {
       "date": "2026-07-22",
@@ -2218,8 +2218,8 @@
           "market": "KOSDAQ",
           "base_price": 30000.0,
           "score": 93.0,
-          "current_price": 36000.0,
-          "return_pct": 20.0
+          "current_price": 34750.0,
+          "return_pct": 15.83
         },
         {
           "code": "005710",
@@ -2227,8 +2227,8 @@
           "market": "KOSDAQ",
           "base_price": 10790.0,
           "score": 93.0,
-          "current_price": 11300.0,
-          "return_pct": 4.73
+          "current_price": 11530.0,
+          "return_pct": 6.86
         },
         {
           "code": "099440",
@@ -2236,8 +2236,8 @@
           "market": "KOSDAQ",
           "base_price": 2990.0,
           "score": 90.0,
-          "current_price": 3285.0,
-          "return_pct": 9.87
+          "current_price": 3350.0,
+          "return_pct": 12.04
         },
         {
           "code": "460930",
@@ -2245,8 +2245,8 @@
           "market": "KOSDAQ",
           "base_price": 12750.0,
           "score": 90.0,
-          "current_price": 9360.0,
-          "return_pct": -26.59
+          "current_price": 9850.0,
+          "return_pct": -22.75
         },
         {
           "code": "214320",
@@ -2258,7 +2258,7 @@
           "return_pct": -8.6
         }
       ],
-      "avg_return_pct": -0.12
+      "avg_return_pct": 0.68
     },
     {
       "date": "2026-07-21",
@@ -2269,8 +2269,8 @@
           "market": "KOSPI",
           "base_price": 298000.0,
           "score": 100.0,
-          "current_price": 269500.0,
-          "return_pct": -9.56
+          "current_price": 270500.0,
+          "return_pct": -9.23
         },
         {
           "code": "030190",
@@ -2278,8 +2278,8 @@
           "market": "KOSPI",
           "base_price": 14080.0,
           "score": 85.0,
-          "current_price": 17330.0,
-          "return_pct": 23.08
+          "current_price": 17020.0,
+          "return_pct": 20.88
         },
         {
           "code": "279570",
@@ -2287,8 +2287,8 @@
           "market": "KOSPI",
           "base_price": 6200.0,
           "score": 85.0,
-          "current_price": 5320.0,
-          "return_pct": -14.19
+          "current_price": 5240.0,
+          "return_pct": -15.48
         },
         {
           "code": "036530",
@@ -2296,8 +2296,8 @@
           "market": "KOSPI",
           "base_price": 52900.0,
           "score": 80.0,
-          "current_price": 36200.0,
-          "return_pct": -31.57
+          "current_price": 35800.0,
+          "return_pct": -32.33
         },
         {
           "code": "441270",
@@ -2305,11 +2305,11 @@
           "market": "KOSDAQ",
           "base_price": 6580.0,
           "score": 76.0,
-          "current_price": 6710.0,
-          "return_pct": 1.98
+          "current_price": 6580.0,
+          "return_pct": 0.0
         }
       ],
-      "avg_return_pct": -6.05
+      "avg_return_pct": -7.23
     },
     {
       "date": "2026-07-20",
@@ -2320,8 +2320,8 @@
           "market": "KOSPI",
           "base_price": 52000.0,
           "score": 93.0,
-          "current_price": 36200.0,
-          "return_pct": -30.38
+          "current_price": 35800.0,
+          "return_pct": -31.15
         },
         {
           "code": "011780",
@@ -2329,8 +2329,8 @@
           "market": "KOSPI",
           "base_price": 123500.0,
           "score": 85.0,
-          "current_price": 96000.0,
-          "return_pct": -22.27
+          "current_price": 95700.0,
+          "return_pct": -22.51
         },
         {
           "code": "000810",
@@ -2338,8 +2338,8 @@
           "market": "KOSPI",
           "base_price": 701000.0,
           "score": 85.0,
-          "current_price": 548000.0,
-          "return_pct": -21.83
+          "current_price": 567000.0,
+          "return_pct": -19.12
         },
         {
           "code": "000370",
@@ -2347,8 +2347,8 @@
           "market": "KOSPI",
           "base_price": 6090.0,
           "score": 85.0,
-          "current_price": 6250.0,
-          "return_pct": 2.63
+          "current_price": 6270.0,
+          "return_pct": 2.96
         },
         {
           "code": "033780",
@@ -2356,11 +2356,11 @@
           "market": "KOSPI",
           "base_price": 179900.0,
           "score": 85.0,
-          "current_price": 174500.0,
-          "return_pct": -3.0
+          "current_price": 172300.0,
+          "return_pct": -4.22
         }
       ],
-      "avg_return_pct": -14.97
+      "avg_return_pct": -14.81
     },
     {
       "date": "2026-07-17",
@@ -2371,8 +2371,8 @@
           "market": "KOSPI",
           "base_price": 52000.0,
           "score": 93.0,
-          "current_price": 36200.0,
-          "return_pct": -30.38
+          "current_price": 35800.0,
+          "return_pct": -31.15
         },
         {
           "code": "011780",
@@ -2380,8 +2380,8 @@
           "market": "KOSPI",
           "base_price": 123500.0,
           "score": 85.0,
-          "current_price": 96000.0,
-          "return_pct": -22.27
+          "current_price": 95700.0,
+          "return_pct": -22.51
         },
         {
           "code": "000810",
@@ -2389,8 +2389,8 @@
           "market": "KOSPI",
           "base_price": 701000.0,
           "score": 85.0,
-          "current_price": 548000.0,
-          "return_pct": -21.83
+          "current_price": 567000.0,
+          "return_pct": -19.12
         },
         {
           "code": "000370",
@@ -2398,8 +2398,8 @@
           "market": "KOSPI",
           "base_price": 6090.0,
           "score": 85.0,
-          "current_price": 6250.0,
-          "return_pct": 2.63
+          "current_price": 6270.0,
+          "return_pct": 2.96
         },
         {
           "code": "033780",
@@ -2407,11 +2407,11 @@
           "market": "KOSPI",
           "base_price": 179900.0,
           "score": 85.0,
-          "current_price": 174500.0,
-          "return_pct": -3.0
+          "current_price": 172300.0,
+          "return_pct": -4.22
         }
       ],
-      "avg_return_pct": -14.97
+      "avg_return_pct": -14.81
     },
     {
       "date": "2026-07-16",
@@ -2422,8 +2422,8 @@
           "market": "KOSDAQ",
           "base_price": 18090.0,
           "score": 90.0,
-          "current_price": 16600.0,
-          "return_pct": -8.24
+          "current_price": 15760.0,
+          "return_pct": -12.88
         },
         {
           "code": "267270",
@@ -2431,8 +2431,8 @@
           "market": "KOSPI",
           "base_price": 129500.0,
           "score": 85.0,
-          "current_price": 85600.0,
-          "return_pct": -33.9
+          "current_price": 87000.0,
+          "return_pct": -32.82
         },
         {
           "code": "004490",
@@ -2440,8 +2440,8 @@
           "market": "KOSPI",
           "base_price": 55000.0,
           "score": 85.0,
-          "current_price": 45500.0,
-          "return_pct": -17.27
+          "current_price": 44750.0,
+          "return_pct": -18.64
         },
         {
           "code": "021240",
@@ -2449,8 +2449,8 @@
           "market": "KOSPI",
           "base_price": 95700.0,
           "score": 85.0,
-          "current_price": 98900.0,
-          "return_pct": 3.34
+          "current_price": 98600.0,
+          "return_pct": 3.03
         },
         {
           "code": "353810",
@@ -2458,11 +2458,11 @@
           "market": "KOSDAQ",
           "base_price": 6380.0,
           "score": 85.0,
-          "current_price": 4895.0,
-          "return_pct": -23.28
+          "current_price": 4790.0,
+          "return_pct": -24.92
         }
       ],
-      "avg_return_pct": -15.87
+      "avg_return_pct": -17.25
     },
     {
       "date": "2026-07-15",
@@ -2473,8 +2473,8 @@
           "market": "KOSDAQ",
           "base_price": 32750.0,
           "score": 85.0,
-          "current_price": 25750.0,
-          "return_pct": -21.37
+          "current_price": 25600.0,
+          "return_pct": -21.83
         },
         {
           "code": "035810",
@@ -2482,8 +2482,8 @@
           "market": "KOSDAQ",
           "base_price": 4425.0,
           "score": 85.0,
-          "current_price": 4570.0,
-          "return_pct": 3.28
+          "current_price": 4555.0,
+          "return_pct": 2.94
         },
         {
           "code": "131290",
@@ -2491,8 +2491,8 @@
           "market": "KOSDAQ",
           "base_price": 277000.0,
           "score": 83.0,
-          "current_price": 170800.0,
-          "return_pct": -38.34
+          "current_price": 176900.0,
+          "return_pct": -36.14
         },
         {
           "code": "446540",
@@ -2500,8 +2500,8 @@
           "market": "KOSDAQ",
           "base_price": 6570.0,
           "score": 75.0,
-          "current_price": 5200.0,
-          "return_pct": -20.85
+          "current_price": 5040.0,
+          "return_pct": -23.29
         },
         {
           "code": "006120",
@@ -2509,11 +2509,11 @@
           "market": "KOSPI",
           "base_price": 54200.0,
           "score": 73.0,
-          "current_price": 67000.0,
-          "return_pct": 23.62
+          "current_price": 67600.0,
+          "return_pct": 24.72
         }
       ],
-      "avg_return_pct": -10.73
+      "avg_return_pct": -10.72
     },
     {
       "date": "2026-07-14",
@@ -2524,8 +2524,8 @@
           "market": "KOSDAQ",
           "base_price": 4005.0,
           "score": 85.0,
-          "current_price": 3265.0,
-          "return_pct": -18.48
+          "current_price": 3255.0,
+          "return_pct": -18.73
         },
         {
           "code": "005300",
@@ -2533,8 +2533,8 @@
           "market": "KOSPI",
           "base_price": 101600.0,
           "score": 85.0,
-          "current_price": 104600.0,
-          "return_pct": 2.95
+          "current_price": 105000.0,
+          "return_pct": 3.35
         },
         {
           "code": "096770",
@@ -2542,8 +2542,8 @@
           "market": "KOSPI",
           "base_price": 110200.0,
           "score": 80.0,
-          "current_price": 97500.0,
-          "return_pct": -11.52
+          "current_price": 98300.0,
+          "return_pct": -10.8
         },
         {
           "code": "219130",
@@ -2551,8 +2551,8 @@
           "market": "KOSDAQ",
           "base_price": 72500.0,
           "score": 75.0,
-          "current_price": 85700.0,
-          "return_pct": 18.21
+          "current_price": 79100.0,
+          "return_pct": 9.1
         },
         {
           "code": "491000",
@@ -2560,11 +2560,11 @@
           "market": "KOSDAQ",
           "base_price": 40350.0,
           "score": 75.0,
-          "current_price": 52600.0,
-          "return_pct": 30.36
+          "current_price": 51100.0,
+          "return_pct": 26.64
         }
       ],
-      "avg_return_pct": 4.3
+      "avg_return_pct": 1.91
     },
     {
       "date": "2026-07-13",
@@ -2575,8 +2575,8 @@
           "market": "KOSDAQ",
           "base_price": 35450.0,
           "score": 90.0,
-          "current_price": 16640.0,
-          "return_pct": -53.06
+          "current_price": 16760.0,
+          "return_pct": -52.72
         },
         {
           "code": "018290",
@@ -2584,8 +2584,8 @@
           "market": "KOSDAQ",
           "base_price": 12230.0,
           "score": 85.0,
-          "current_price": 12410.0,
-          "return_pct": 1.47
+          "current_price": 12150.0,
+          "return_pct": -0.65
         },
         {
           "code": "096770",
@@ -2593,8 +2593,8 @@
           "market": "KOSPI",
           "base_price": 102900.0,
           "score": 85.0,
-          "current_price": 97500.0,
-          "return_pct": -5.25
+          "current_price": 98300.0,
+          "return_pct": -4.47
         },
         {
           "code": "001450",
@@ -2602,8 +2602,8 @@
           "market": "KOSPI",
           "base_price": 38150.0,
           "score": 85.0,
-          "current_price": 35350.0,
-          "return_pct": -7.34
+          "current_price": 35700.0,
+          "return_pct": -6.42
         },
         {
           "code": "032640",
@@ -2611,11 +2611,11 @@
           "market": "KOSPI",
           "base_price": 14960.0,
           "score": 85.0,
-          "current_price": 14480.0,
-          "return_pct": -3.21
+          "current_price": 14260.0,
+          "return_pct": -4.68
         }
       ],
-      "avg_return_pct": -13.48
+      "avg_return_pct": -13.79
     },
     {
       "date": "2026-07-10",
@@ -2626,8 +2626,8 @@
           "market": "KOSDAQ",
           "base_price": 7910.0,
           "score": 90.0,
-          "current_price": 11140.0,
-          "return_pct": 40.83
+          "current_price": 10750.0,
+          "return_pct": 35.9
         },
         {
           "code": "030000",
@@ -2635,8 +2635,8 @@
           "market": "KOSPI",
           "base_price": 19990.0,
           "score": 85.0,
-          "current_price": 19580.0,
-          "return_pct": -2.05
+          "current_price": 19830.0,
+          "return_pct": -0.8
         },
         {
           "code": "000080",
@@ -2653,8 +2653,8 @@
           "market": "KOSPI",
           "base_price": 37900.0,
           "score": 75.0,
-          "current_price": 64200.0,
-          "return_pct": 69.39
+          "current_price": 65000.0,
+          "return_pct": 71.5
         },
         {
           "code": "101730",
@@ -2662,11 +2662,11 @@
           "market": "KOSDAQ",
           "base_price": 4945.0,
           "score": 73.0,
-          "current_price": 4115.0,
-          "return_pct": -16.78
+          "current_price": 4005.0,
+          "return_pct": -19.01
         }
       ],
-      "avg_return_pct": 19.07
+      "avg_return_pct": 18.31
     },
     {
       "date": "2026-07-09",
@@ -2677,8 +2677,8 @@
           "market": "KOSDAQ",
           "base_price": 2440.0,
           "score": 93.0,
-          "current_price": 1813.0,
-          "return_pct": -25.7
+          "current_price": 1803.0,
+          "return_pct": -26.11
         },
         {
           "code": "028670",
@@ -2686,8 +2686,8 @@
           "market": "KOSPI",
           "base_price": 5170.0,
           "score": 85.0,
-          "current_price": 5070.0,
-          "return_pct": -1.93
+          "current_price": 5180.0,
+          "return_pct": 0.19
         },
         {
           "code": "033780",
@@ -2695,8 +2695,8 @@
           "market": "KOSPI",
           "base_price": 184300.0,
           "score": 85.0,
-          "current_price": 174500.0,
-          "return_pct": -5.32
+          "current_price": 172300.0,
+          "return_pct": -6.51
         },
         {
           "code": "084110",
@@ -2704,8 +2704,8 @@
           "market": "KOSDAQ",
           "base_price": 26600.0,
           "score": 85.0,
-          "current_price": 21150.0,
-          "return_pct": -20.49
+          "current_price": 20650.0,
+          "return_pct": -22.37
         },
         {
           "code": "439090",
@@ -2713,11 +2713,11 @@
           "market": "KOSDAQ",
           "base_price": 17600.0,
           "score": 80.0,
-          "current_price": 17820.0,
-          "return_pct": 1.25
+          "current_price": 17690.0,
+          "return_pct": 0.51
         }
       ],
-      "avg_return_pct": -10.44
+      "avg_return_pct": -10.86
     },
     {
       "date": "2026-07-08",
@@ -2728,8 +2728,8 @@
           "market": "KOSPI",
           "base_price": 14690.0,
           "score": 93.0,
-          "current_price": 15540.0,
-          "return_pct": 5.79
+          "current_price": 15630.0,
+          "return_pct": 6.4
         },
         {
           "code": "237880",
@@ -2737,8 +2737,8 @@
           "market": "KOSDAQ",
           "base_price": 11230.0,
           "score": 90.0,
-          "current_price": 11040.0,
-          "return_pct": -1.69
+          "current_price": 10830.0,
+          "return_pct": -3.56
         },
         {
           "code": "079940",
@@ -2746,8 +2746,8 @@
           "market": "KOSDAQ",
           "base_price": 31850.0,
           "score": 85.0,
-          "current_price": 48100.0,
-          "return_pct": 51.02
+          "current_price": 48300.0,
+          "return_pct": 51.65
         },
         {
           "code": "175330",
@@ -2755,8 +2755,8 @@
           "market": "KOSPI",
           "base_price": 28000.0,
           "score": 85.0,
-          "current_price": 24300.0,
-          "return_pct": -13.21
+          "current_price": 24500.0,
+          "return_pct": -12.5
         },
         {
           "code": "030200",
@@ -2764,11 +2764,11 @@
           "market": "KOSPI",
           "base_price": 55500.0,
           "score": 85.0,
-          "current_price": 44250.0,
-          "return_pct": -20.27
+          "current_price": 43850.0,
+          "return_pct": -20.99
         }
       ],
-      "avg_return_pct": 4.33
+      "avg_return_pct": 4.2
     },
     {
       "date": "2026-07-07",
@@ -2779,8 +2779,8 @@
           "market": "KOSPI",
           "base_price": 52900.0,
           "score": 85.0,
-          "current_price": 36200.0,
-          "return_pct": -31.57
+          "current_price": 35800.0,
+          "return_pct": -32.33
         },
         {
           "code": "139130",
@@ -2788,8 +2788,8 @@
           "market": "KOSPI",
           "base_price": 18300.0,
           "score": 85.0,
-          "current_price": 15720.0,
-          "return_pct": -14.1
+          "current_price": 16130.0,
+          "return_pct": -11.86
         },
         {
           "code": "151860",
@@ -2797,8 +2797,8 @@
           "market": "KOSDAQ",
           "base_price": 5740.0,
           "score": 85.0,
-          "current_price": 3670.0,
-          "return_pct": -36.06
+          "current_price": 3745.0,
+          "return_pct": -34.76
         },
         {
           "code": "018670",
@@ -2806,8 +2806,8 @@
           "market": "KOSPI",
           "base_price": 227500.0,
           "score": 83.0,
-          "current_price": 219500.0,
-          "return_pct": -3.52
+          "current_price": 220500.0,
+          "return_pct": -3.08
         },
         {
           "code": "052330",
@@ -2815,11 +2815,11 @@
           "market": "KOSDAQ",
           "base_price": 11380.0,
           "score": 75.0,
-          "current_price": 8830.0,
-          "return_pct": -22.41
+          "current_price": 8960.0,
+          "return_pct": -21.27
         }
       ],
-      "avg_return_pct": -21.53
+      "avg_return_pct": -20.66
     },
     {
       "date": "2026-07-06",
@@ -2830,8 +2830,8 @@
           "market": "KOSPI",
           "base_price": 132500.0,
           "score": 90.0,
-          "current_price": 94900.0,
-          "return_pct": -28.38
+          "current_price": 93200.0,
+          "return_pct": -29.66
         },
         {
           "code": "039830",
@@ -2839,8 +2839,8 @@
           "market": "KOSDAQ",
           "base_price": 20400.0,
           "score": 90.0,
-          "current_price": 15840.0,
-          "return_pct": -22.35
+          "current_price": 15650.0,
+          "return_pct": -23.28
         },
         {
           "code": "026960",
@@ -2848,8 +2848,8 @@
           "market": "KOSPI",
           "base_price": 25950.0,
           "score": 85.0,
-          "current_price": 25600.0,
-          "return_pct": -1.35
+          "current_price": 25450.0,
+          "return_pct": -1.93
         },
         {
           "code": "105560",
@@ -2857,8 +2857,8 @@
           "market": "KOSPI",
           "base_price": 170100.0,
           "score": 85.0,
-          "current_price": 145900.0,
-          "return_pct": -14.23
+          "current_price": 151000.0,
+          "return_pct": -11.23
         },
         {
           "code": "034950",
@@ -2866,11 +2866,11 @@
           "market": "KOSDAQ",
           "base_price": 101700.0,
           "score": 85.0,
-          "current_price": 98800.0,
-          "return_pct": -2.85
+          "current_price": 98100.0,
+          "return_pct": -3.54
         }
       ],
-      "avg_return_pct": -13.83
+      "avg_return_pct": -13.93
     },
     {
       "date": "2026-07-03",
@@ -2881,8 +2881,8 @@
           "market": "KOSPI",
           "base_price": 132500.0,
           "score": 90.0,
-          "current_price": 94900.0,
-          "return_pct": -28.38
+          "current_price": 93200.0,
+          "return_pct": -29.66
         },
         {
           "code": "039830",
@@ -2890,8 +2890,8 @@
           "market": "KOSDAQ",
           "base_price": 20400.0,
           "score": 90.0,
-          "current_price": 15840.0,
-          "return_pct": -22.35
+          "current_price": 15650.0,
+          "return_pct": -23.28
         },
         {
           "code": "026960",
@@ -2899,8 +2899,8 @@
           "market": "KOSPI",
           "base_price": 25950.0,
           "score": 85.0,
-          "current_price": 25600.0,
-          "return_pct": -1.35
+          "current_price": 25450.0,
+          "return_pct": -1.93
         },
         {
           "code": "105560",
@@ -2908,8 +2908,8 @@
           "market": "KOSPI",
           "base_price": 170100.0,
           "score": 85.0,
-          "current_price": 145900.0,
-          "return_pct": -14.23
+          "current_price": 151000.0,
+          "return_pct": -11.23
         },
         {
           "code": "034950",
@@ -2917,11 +2917,11 @@
           "market": "KOSDAQ",
           "base_price": 101700.0,
           "score": 85.0,
-          "current_price": 98800.0,
-          "return_pct": -2.85
+          "current_price": 98100.0,
+          "return_pct": -3.54
         }
       ],
-      "avg_return_pct": -13.83
+      "avg_return_pct": -13.93
     }
   ]
 }
