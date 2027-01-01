@@ -1,12 +1,17 @@
 {
-  "generated_at": "2027-01-01T11:04:00.478510+09:00",
+  "generated_at": "2027-01-02T01:35:27.016637+09:00",
   "summary": {
-    "days": 140,
+    "days": 141,
     "picks": 255,
     "avg_return_pct": -6.67,
     "win_rate_pct": 31.4
   },
   "entries": [
+    {
+      "date": "2027-01-02",
+      "picks": [],
+      "avg_return_pct": null
+    },
     {
       "date": "2027-01-01",
       "picks": [],
